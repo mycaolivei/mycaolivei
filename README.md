@@ -28,7 +28,7 @@ Aqui estão algumas das tecnologias e conceitos com os quais tive contato e esto
 Ficarei feliz em me conectar com você!
 
 * *LinkedIn:* [Mychaela Oliveira](https://www.linkedin.com/in/mychaela-oliveira-635500195/)
-* *Email:* [olindape5@gmail.com](mailto:olindape5@gmail.com)
+* *Email:* [mychaelaoliveira137@gmail.com](mailto:mychaelaoliveira137@gmail.com)
 
 
 <p align="center">
